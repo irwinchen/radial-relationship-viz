@@ -1,0 +1,846 @@
+{
+    "nodes":[
+        {
+          "id": "Gordon Gekko Securities LLC",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 0,
+          "description": "Central entity"
+        },
+        {
+          "id": "Randolph Duke Partners",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 1,
+          "description": "Primary investment partner"
+        },
+        {
+          "id": "Blue Star Group",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 1,
+          "description": "Former strategic partner"
+        },
+        {
+          "id": "Jordan Belfort Fund",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 1,
+          "description": "Active investment fund"
+        },
+        {
+          "id": "Stratton Oakmont",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 1,
+          "description": "Legacy fund relationship"
+        },
+        {
+          "id": "Zion Capital Partners",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 1,
+          "description": "Emerging markets focused investment firm"
+        },
+        {
+          "id": "Niobe Ventures",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 1,
+          "description": "Private equity fund focused on distressed assets"
+        },
+        {
+          "id": "Bud Fox Global Markets, Inc.",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Former market services provider"
+        },
+        {
+          "id": "Carl Fox Global Markets Limited",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Current international trading partner"
+        },
+        {
+          "id": "Alternative Ventures",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Discontinued division"
+        },
+        {
+          "id": "Global Credit Division (GCD)",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Active credit operations division"
+        },
+        {
+          "id": "Global Securities Markets",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Primary securities trading division"
+        },
+        {
+          "id": "Mortimer Duke Limited",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Former UK subsidiary"
+        },
+        {
+          "id": "Morpheus Hedge Fund",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Specialized in high-frequency algorithmic trading"
+        },
+        {
+          "id": "Trinity Investment Management",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Technology sector investment specialist"
+        },
+        {
+          "id": "Neo Analytics Division",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Quantitative research and algorithm development"
+        },
+        {
+          "id": "Oracle Consulting Group",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Regulatory compliance advisory"
+        },
+        {
+          "id": "Tank Securities LLC",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Former broker-dealer relationship"
+        },
+        {
+          "id": "Dozer Capital Management",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "Long-short equity strategies partner"
+        },
+        {
+          "id": "Switch Market Making",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 2,
+          "description": "High-volume trading operations"
+        },
+        {
+          "id": "Louis Winthorpe III",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former VP of Due Diligence, managed Blue Star relationship until 2009"
+        },
+        {
+          "id": "Billy Ray Valentine",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former Managing Director, Credit Facilities"
+        },
+        {
+          "id": "Jim Young",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former portfolio manager, now at Bank of America"
+        },
+        {
+          "id": "Michael Brantley",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former Global Head of Equity Structured Products"
+        },
+        {
+          "id": "Thomas Anderson",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Current",
+          "proximity": 3,
+          "description": "Chief Risk Officer at Zion Capital Partners"
+        },
+        {
+          "id": "Sarah Connor",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Current",
+          "proximity": 3,
+          "description": "Head of Compliance, responsible for regulatory oversight"
+        },
+        {
+          "id": "Kyle Reese",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Current",
+          "proximity": 3,
+          "description": "Senior Portfolio Manager for European markets"
+        },
+        {
+          "id": "John McClane",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former Head of Security Operations, retired 2018"
+        },
+        {
+          "id": "Hans Gruber",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former Chief Investment Officer for European Division"
+        },
+        {
+          "id": "Ellen Ripley",
+          "type": "Person",
+          "contact_type": "Key Contact",
+          "status": "Current",
+          "proximity": 3,
+          "description": "Managing Director of Alternative Investments"
+        },
+        {
+          "id": "Maverick Capital Advisors",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 3,
+          "description": "Aviation sector investment specialist"
+        },
+        {
+          "id": "Iceman Trading Partners",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 3,
+          "description": "Commodities trading firm"
+        },
+        {
+          "id": "Viper Strategic Fund",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 3,
+          "description": "Closed tactical trading fund"
+        },
+        {
+          "id": "Jester Investment Group",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 3,
+          "description": "Entertainment and media sector investments"
+        },
+        {
+          "id": "Rick Blaine",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Senior Analyst at Maverick Capital Advisors"
+        },
+        {
+          "id": "Ilsa Lund",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Director of Research at Iceman Trading Partners"
+        },
+        {
+          "id": "Victor Laszlo",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Former",
+          "proximity": 4,
+          "description": "Former Managing Partner at Viper Strategic Fund"
+        },
+        {
+          "id": "Sam Spade",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Lead Investigator for Oracle Consulting Group"
+        },
+        {
+          "id": "Brigid O'Shaughnessy",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Former",
+          "proximity": 4,
+          "description": "Former Legal Counsel at Trinity Investment Management"
+        },
+        {
+          "id": "Jake Gittes",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Senior Due Diligence Specialist at Jester Investment Group"
+        },
+        {
+          "id": "Evelyn Mulwray",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Former",
+          "proximity": 4,
+          "description": "Former Treasurer at Dozer Capital Management"
+        },
+        {
+          "id": "Philip Marlowe",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Chief Operating Officer at Morpheus Hedge Fund"
+        },
+        {
+          "id": "Vivian Rutledge",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Head of Strategic Partnerships at Carl Fox Global Markets"
+        },
+        {
+          "id": "Carmen Sternwood",
+          "type": "Person",
+          "contact_type": "External Contact",
+          "status": "Former",
+          "proximity": 4,
+          "description": "Former Director of Business Development"
+        },
+        {
+          "id": "Quantum Derivatives Fund",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Specialized derivatives trading fund"
+        },
+        {
+          "id": "Phoenix Rising Capital",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Restructuring and turnaround specialist"
+        },
+        {
+          "id": "Atlantis Global Partners",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Dissolved offshore investment vehicle"
+        },
+        {
+          "id": "Olympus Asset Management",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Real estate investment trust manager"
+        },
+        {
+          "id": "Titan Credit Services",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Credit analysis and monitoring division"
+        },
+        {
+          "id": "Poseidon Maritime Fund",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Closed shipping and maritime fund"
+        },
+        {
+          "id": "Diana Chen",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Current",
+          "proximity": 3,
+          "description": "Compliance Officer at Phoenix Rising Capital"
+        },
+        {
+          "id": "Marcus Kane",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former Trader at Atlantis Global Partners"
+        },
+        {
+          "id": "Abigail Griffin",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Current",
+          "proximity": 3,
+          "description": "Risk Manager at Quantum Derivatives Fund"
+        },
+        {
+          "id": "Bellamy Blake",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Current",
+          "proximity": 3,
+          "description": "Operations Manager at Olympus Asset Management"
+        },
+        {
+          "id": "Clarke Griffin",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Former",
+          "proximity": 3,
+          "description": "Former Analyst at Poseidon Maritime Fund"
+        },
+        {
+          "id": "Raven Reyes",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Technology Lead at Titan Credit Services"
+        },
+        {
+          "id": "Octavia Blake",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Portfolio Coordinator at Iceman Trading Partners"
+        },
+        {
+          "id": "Finn Collins",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Former",
+          "proximity": 4,
+          "description": "Former Junior Analyst at Viper Strategic Fund"
+        },
+        {
+          "id": "Jasper Jordan",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Data Analyst at Neo Analytics Division"
+        },
+        {
+          "id": "Monty Green",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Current",
+          "proximity": 4,
+          "description": "Research Associate at Jester Investment Group"
+        },
+        {
+          "id": "Harper McIntyre",
+          "type": "Person",
+          "contact_type": "Peripheral Contact",
+          "status": "Former",
+          "proximity": 4,
+          "description": "Former Compliance Assistant at Oracle Consulting"
+        },
+        {
+          "id": "Apollo Strategic Ventures",
+          "type": "Entity",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Venture capital firm focusing on fintech startups"
+        },
+        {
+          "id": "Artemis Growth Fund",
+          "type": "Fund",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Small-cap growth equity fund"
+        },
+        {
+          "id": "Hermes Trading Systems",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Electronic trading platform division"
+        },
+        {
+          "id": "Athena Risk Analytics",
+          "type": "Division",
+          "contact_type": "",
+          "status": "Other",
+          "proximity": 4,
+          "description": "Risk modeling and analytics division"
+        }
+    ],
+    "links":[
+        {
+          "source": "Gordon Gekko Securities LLC",
+          "target": "Randolph Duke Partners",
+          "description": "Primary investment partnership"
+        },
+        {
+          "source": "Gordon Gekko Securities LLC",
+          "target": "Blue Star Group",
+          "description": "Former strategic alliance"
+        },
+        {
+          "source": "Gordon Gekko Securities LLC",
+          "target": "Jordan Belfort Fund",
+          "description": "Active fund relationship"
+        },
+        {
+          "source": "Gordon Gekko Securities LLC",
+          "target": "Stratton Oakmont",
+          "description": "Legacy fund connection"
+        },
+        {
+          "source": "Gordon Gekko Securities LLC",
+          "target": "Zion Capital Partners",
+          "description": "Joint venture partnership"
+        },
+        {
+          "source": "Gordon Gekko Securities LLC",
+          "target": "Niobe Ventures",
+          "description": "Private equity collaboration"
+        },
+        {
+          "source": "Randolph Duke Partners",
+          "target": "Billy Ray Valentine",
+          "description": "Former Managing Director relationship"
+        },
+        {
+          "source": "Blue Star Group",
+          "target": "Louis Winthorpe III",
+          "description": "Due diligence oversight"
+        },
+        {
+          "source": "Bud Fox Global Markets, Inc.",
+          "target": "Global Securities Markets",
+          "description": "Division operations"
+        },
+        {
+          "source": "Bud Fox Global Markets, Inc.",
+          "target": "Michael Brantley",
+          "description": "Former executive"
+        },
+        {
+          "source": "Michael Brantley",
+          "target": "Louis Winthorpe III",
+          "description": "Collaborated on structured products"
+        },
+        {
+          "source": "Mortimer Duke Limited",
+          "target": "Louis Winthorpe III",
+          "description": "Deal termination signatory"
+        },
+        {
+          "source": "Zion Capital Partners",
+          "target": "Thomas Anderson",
+          "description": "Chief Risk Officer"
+        },
+        {
+          "source": "Zion Capital Partners",
+          "target": "Neo Analytics Division",
+          "description": "Analytics support"
+        },
+        {
+          "source": "Morpheus Hedge Fund",
+          "target": "Neo Analytics Division",
+          "description": "Technology partnership"
+        },
+        {
+          "source": "Trinity Investment Management",
+          "target": "Morpheus Hedge Fund",
+          "description": "Strategic partnership"
+        },
+        {
+          "source": "Oracle Consulting Group",
+          "target": "Zion Capital Partners",
+          "description": "Compliance advisory"
+        },
+        {
+          "source": "Oracle Consulting Group",
+          "target": "Gordon Gekko Securities LLC",
+          "description": "Regulatory consulting"
+        },
+        {
+          "source": "Niobe Ventures",
+          "target": "Tank Securities LLC",
+          "description": "Broker-dealer relationship"
+        },
+        {
+          "source": "Tank Securities LLC",
+          "target": "Switch Market Making",
+          "description": "Market making services"
+        },
+        {
+          "source": "Dozer Capital Management",
+          "target": "Niobe Ventures",
+          "description": "Co-investment partnership"
+        },
+        {
+          "source": "Trinity Investment Management",
+          "target": "Thomas Anderson",
+          "description": "Advisory board member"
+        },
+        {
+          "source": "Carl Fox Global Markets Limited",
+          "target": "Sarah Connor",
+          "description": "Head of Compliance"
+        },
+        {
+          "source": "Global Securities Markets",
+          "target": "Kyle Reese",
+          "description": "European markets portfolio manager"
+        },
+        {
+          "source": "Alternative Ventures",
+          "target": "John McClane",
+          "description": "Former division head"
+        },
+        {
+          "source": "Blue Star Group",
+          "target": "Hans Gruber",
+          "description": "Former CIO relationship"
+        },
+        {
+          "source": "Jordan Belfort Fund",
+          "target": "Ellen Ripley",
+          "description": "Alternative investments oversight"
+        },
+        {
+          "source": "Randolph Duke Partners",
+          "target": "Maverick Capital Advisors",
+          "description": "Aviation sector partnership"
+        },
+        {
+          "source": "Zion Capital Partners",
+          "target": "Iceman Trading Partners",
+          "description": "Commodities trading collaboration"
+        },
+        {
+          "source": "Stratton Oakmont",
+          "target": "Viper Strategic Fund",
+          "description": "Former tactical fund relationship"
+        },
+        {
+          "source": "Trinity Investment Management",
+          "target": "Jester Investment Group",
+          "description": "Media sector co-investment"
+        },
+        {
+          "source": "Maverick Capital Advisors",
+          "target": "Rick Blaine",
+          "description": "Senior Analyst"
+        },
+        {
+          "source": "Iceman Trading Partners",
+          "target": "Ilsa Lund",
+          "description": "Director of Research"
+        },
+        {
+          "source": "Viper Strategic Fund",
+          "target": "Victor Laszlo",
+          "description": "Former Managing Partner"
+        },
+        {
+          "source": "Oracle Consulting Group",
+          "target": "Sam Spade",
+          "description": "Lead Investigator"
+        },
+        {
+          "source": "Trinity Investment Management",
+          "target": "Brigid O'Shaughnessy",
+          "description": "Former Legal Counsel"
+        },
+        {
+          "source": "Jester Investment Group",
+          "target": "Jake Gittes",
+          "description": "Due diligence specialist"
+        },
+        {
+          "source": "Dozer Capital Management",
+          "target": "Evelyn Mulwray",
+          "description": "Former Treasurer"
+        },
+        {
+          "source": "Morpheus Hedge Fund",
+          "target": "Philip Marlowe",
+          "description": "Chief Operating Officer"
+        },
+        {
+          "source": "Carl Fox Global Markets Limited",
+          "target": "Vivian Rutledge",
+          "description": "Strategic Partnerships"
+        },
+        {
+          "source": "Bud Fox Global Markets, Inc.",
+          "target": "Carmen Sternwood",
+          "description": "Former Business Development"
+        },
+        {
+          "source": "Morpheus Hedge Fund",
+          "target": "Quantum Derivatives Fund",
+          "description": "Derivatives trading partnership"
+        },
+        {
+          "source": "Niobe Ventures",
+          "target": "Phoenix Rising Capital",
+          "description": "Restructuring advisory"
+        },
+        {
+          "source": "Zion Capital Partners",
+          "target": "Atlantis Global Partners",
+          "description": "Former offshore vehicle"
+        },
+        {
+          "source": "Dozer Capital Management",
+          "target": "Olympus Asset Management",
+          "description": "Real estate investment collaboration"
+        },
+        {
+          "source": "Global Credit Division (GCD)",
+          "target": "Titan Credit Services",
+          "description": "Credit monitoring services"
+        },
+        {
+          "source": "Stratton Oakmont",
+          "target": "Poseidon Maritime Fund",
+          "description": "Former maritime fund"
+        },
+        {
+          "source": "Phoenix Rising Capital",
+          "target": "Diana Chen",
+          "description": "Compliance Officer"
+        },
+        {
+          "source": "Atlantis Global Partners",
+          "target": "Marcus Kane",
+          "description": "Former Trader"
+        },
+        {
+          "source": "Quantum Derivatives Fund",
+          "target": "Abigail Griffin",
+          "description": "Risk Manager"
+        },
+        {
+          "source": "Olympus Asset Management",
+          "target": "Bellamy Blake",
+          "description": "Operations Manager"
+        },
+        {
+          "source": "Poseidon Maritime Fund",
+          "target": "Clarke Griffin",
+          "description": "Former Analyst"
+        },
+        {
+          "source": "Titan Credit Services",
+          "target": "Raven Reyes",
+          "description": "Technology Lead"
+        },
+        {
+          "source": "Iceman Trading Partners",
+          "target": "Octavia Blake",
+          "description": "Portfolio Coordinator"
+        },
+        {
+          "source": "Viper Strategic Fund",
+          "target": "Finn Collins",
+          "description": "Former Junior Analyst"
+        },
+        {
+          "source": "Neo Analytics Division",
+          "target": "Jasper Jordan",
+          "description": "Data Analyst"
+        },
+        {
+          "source": "Jester Investment Group",
+          "target": "Monty Green",
+          "description": "Research Associate"
+        },
+        {
+          "source": "Oracle Consulting Group",
+          "target": "Harper McIntyre",
+          "description": "Former Compliance Assistant"
+        },
+        {
+          "source": "Trinity Investment Management",
+          "target": "Apollo Strategic Ventures",
+          "description": "Fintech venture investments"
+        },
+        {
+          "source": "Jordan Belfort Fund",
+          "target": "Artemis Growth Fund",
+          "description": "Small-cap investment partnership"
+        },
+        {
+          "source": "Switch Market Making",
+          "target": "Hermes Trading Systems",
+          "description": "Electronic trading platform"
+        },
+        {
+          "source": "Neo Analytics Division",
+          "target": "Athena Risk Analytics",
+          "description": "Risk modeling collaboration"
+        },
+        {
+          "source": "Quantum Derivatives Fund",
+          "target": "Hermes Trading Systems",
+          "description": "Trading technology partnership"
+        },
+        {
+          "source": "Phoenix Rising Capital",
+          "target": "Apollo Strategic Ventures",
+          "description": "Restructuring advisory services"
+        }
+    ]
+}
